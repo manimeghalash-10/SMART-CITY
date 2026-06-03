@@ -1,0 +1,176 @@
+/* =========================
+   LIBRARY CONTAINER
+========================= */
+.lib-container {
+  min-height: 100vh;
+  padding: 50px 20px;
+
+  /* UPDATED BACKGROUND ONLY */
+  background: linear-gradient(135deg, #e0f7ff, #ffffff);
+
+  font-family: "Segoe UI", sans-serif;
+  text-align: center;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   TOP NAV (PREVIOUS / NEXT)
+========================= */
+.top-nav {
+  width: 100%;
+  max-width: 1000px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 18px;
+  margin-bottom: 25px;
+
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+}
+
+.nav-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+
+  border: none;
+  cursor: pointer;
+
+  background: #0284c7;
+  color: white;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #0369a1;
+  transform: scale(1.05);
+}
+
+.page-indicator {
+  font-size: 14px;
+  color: #0c4a6e;
+  font-weight: 500;
+}
+
+.page-indicator span {
+  color: #0284c7;
+  font-weight: bold;
+}
+
+/* =========================
+   TITLE
+========================= */
+.lib-title {
+  font-size: 34px;
+  margin-bottom: 30px;
+  font-weight: bold;
+  color: #0c4a6e;
+  letter-spacing: 1px;
+}
+
+/* =========================
+   GRID
+========================= */
+.lib-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 25px;
+
+  width: 100%;
+  max-width: 1150px;
+}
+
+/* =========================
+   CARD
+========================= */
+.lib-card {
+  padding: 20px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(8px);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+
+  transition: all 0.3s ease;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.lib-card:hover {
+  transform: translateY(-8px) scale(1.02);
+  box-shadow: 0 12px 30px rgba(0, 0, 0, 0.18);
+}
+
+/* =========================
+   BOOK TITLE
+========================= */
+.lib-card h2 {
+  font-size: 18px;
+  color: #1e3a8a;
+  margin-bottom: 8px;
+}
+
+/* =========================
+   AUTHOR
+========================= */
+.lib-author {
+  font-size: 14px;
+  color: #475569;
+}
+
+/* =========================
+   BUTTON
+========================= */
+.lib-btn {
+  margin-top: 14px;
+  padding: 8px 16px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  color: white;
+
+  font-size: 14px;
+  cursor: pointer;
+
+  transition: all 0.25s ease;
+}
+
+.lib-btn:hover {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  transform: scale(1.05);
+}
+
+.lib-btn:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 500px) {
+  .lib-title {
+    font-size: 26px;
+  }
+
+  .top-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

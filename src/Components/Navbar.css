@@ -1,0 +1,126 @@
+/* RESET (important for proper alignment) */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* ROOT COLORS */
+:root {
+  --primary: #0f172a;       /* Dark navy */
+  --secondary: #38bdf8;     /* Sky blue */
+  --accent: #22c55e;        /* Green */
+  --white: #ffffff;
+  --light: #e2e8f0;
+}
+
+/* NAVBAR (GLASS EFFECT) */
+.navbar {
+  background: rgba(15, 23, 42, 0.75);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px); /* ✅ Safari support */
+  color: var(--white);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 60px;
+  position: fixed;
+  width: 100%;
+  top: 0;
+  left: 0;
+  z-index: 1000;
+  border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+/* LOGO */
+.logo {
+  font-size: 26px;
+  font-weight: bold;
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+
+  /* ✅ FIXED (no warning issue) */
+  background-clip: text;
+  -webkit-background-clip: text;
+
+  color: transparent;
+  -webkit-text-fill-color: transparent;
+
+  cursor: pointer;
+}
+
+/* NAV LINKS */
+.nav-links {
+  list-style: none;
+  display: flex;
+  align-items: center;
+}
+
+/* spacing */
+.nav-links li {
+  margin-left: 30px;
+  position: relative;
+}
+
+/* NORMAL LINKS */
+.nav-links a {
+  color: var(--light);
+  text-decoration: none;
+  font-size: 16px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+/* HOVER UNDERLINE EFFECT */
+.nav-links a::after {
+  content: "";
+  position: absolute;
+  width: 0%;
+  height: 2px;
+  bottom: -5px;
+  left: 0;
+  background: var(--secondary);
+  transition: width 0.3s ease;
+}
+
+.nav-links a:hover::after {
+  width: 100%;
+}
+
+.nav-links a:hover {
+  color: var(--white);
+}
+
+/* LOGIN BUTTON */
+.login-btn {
+  background: linear-gradient(90deg, #38bdf8, #22c55e);
+  color: white !important;
+  padding: 8px 20px;
+  border-radius: 20px;
+  font-weight: bold;
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.login-btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 12px rgba(56, 189, 248, 0.6);
+}
+
+/* ✅ RESPONSIVE (Mobile Support) */
+@media (max-width: 768px) {
+  .navbar {
+    padding: 15px 20px;
+  }
+
+  .nav-links {
+    gap: 15px;
+  }
+
+  .nav-links li {
+    margin-left: 15px;
+  }
+
+  .logo {
+    font-size: 20px;
+  }
+}

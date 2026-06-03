@@ -1,0 +1,174 @@
+/* =========================
+   GLOBAL BACKGROUND
+========================= */
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #e0f7ff, #ffffff);
+}
+
+/* =========================
+   MAIN CONTAINER
+========================= */
+.farm-container {
+  padding: 20px;
+  text-align: center;
+  min-height: 100vh;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+/* =========================
+   TOP NAV (FIXED CENTER ALIGN)
+========================= */
+.top-nav {
+  width: 90%;
+  max-width: 1100px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 20px;
+  margin-bottom: 20px;
+
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(12px);
+
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+}
+
+.nav-btn {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+
+  background: #0288d1;
+  color: white;
+  font-weight: 500;
+
+  transition: 0.3s;
+}
+
+.nav-btn:hover {
+  background: #0277bd;
+}
+
+/* =========================
+   TITLE
+========================= */
+.farm-container h1 {
+  margin: 10px 0 25px 0;
+  color: #0f172a;
+  font-size: 28px;
+}
+
+/* =========================
+   FORM (CENTERED DASHBOARD STYLE)
+========================= */
+.farm-form {
+  width: 95%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+
+  margin-bottom: 25px;
+}
+
+.farm-form input,
+.farm-form select {
+  padding: 10px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  min-width: 160px;
+}
+
+/* =========================
+   ADD BUTTON
+========================= */
+.add-btn {
+  background: #2e7d32;
+  color: white;
+  padding: 10px 16px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  background: #1b5e20;
+}
+
+/* =========================
+   GRID (CENTERED CARDS)
+========================= */
+.farm-grid {
+  width: 95%;
+  max-width: 1100px;
+
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
+
+/* =========================
+   FARM CARD
+========================= */
+.farm-card {
+  background: rgba(255, 255, 255, 0.95);
+  border-radius: 12px;
+  padding: 15px;
+  width: 240px;
+
+  box-shadow: 0 6px 14px rgba(0,0,0,0.1);
+  transition: 0.3s;
+}
+
+.farm-card:hover {
+  transform: translateY(-5px);
+}
+
+/* =========================
+   STATUS
+========================= */
+.status {
+  font-weight: bold;
+  margin-top: 10px;
+}
+
+.status.normal {
+  color: green;
+}
+
+.status.warning {
+  color: orange;
+}
+
+.status.critical {
+  color: red;
+}
+
+/* =========================
+   RESPONSIVE FIX
+========================= */
+@media (max-width: 768px) {
+  .top-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .farm-form {
+    flex-direction: column;
+    align-items: center;
+  }
+}

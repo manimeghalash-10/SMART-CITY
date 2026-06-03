@@ -1,0 +1,164 @@
+/* MAIN CONTAINER */
+.libform-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;   /* ✅ important fix */
+  align-items: center;
+
+  /* UPDATED BACKGROUND ONLY */
+  background: linear-gradient(135deg, #e0f7ff, #ffffff);
+
+  padding: 20px;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* TOP NAV */
+.top-nav {
+  width: 100%;
+  max-width: 800px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 12px 16px;
+  margin-bottom: 25px;
+
+  border-radius: 12px;
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+
+  border: 1px solid rgba(255, 255, 255, 0.6);
+}
+
+.nav-btn {
+  padding: 8px 14px;
+  border-radius: 8px;
+
+  border: none;
+  cursor: pointer;
+
+  background: #0284c7;
+  color: white;
+  font-weight: 500;
+
+  transition: 0.3s ease;
+}
+
+.nav-btn:hover {
+  background: #0369a1;
+  transform: scale(1.05);
+}
+
+.page-indicator {
+  font-size: 14px;
+  color: #0c4a6e;
+  font-weight: 500;
+}
+
+.page-indicator span {
+  color: #0284c7;
+  font-weight: bold;
+}
+
+/* FORM CARD */
+.libform-form {
+  width: 340px;
+  padding: 30px;
+  border-radius: 18px;
+
+  background: rgba(255, 255, 255, 0.85);
+  backdrop-filter: blur(10px);
+
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+
+  transition: 0.3s ease;
+}
+
+.libform-form:hover {
+  transform: translateY(-5px);
+}
+
+/* TITLE */
+.libform-title {
+  text-align: center;
+  margin-bottom: 25px;
+  font-size: 24px;
+  font-weight: 600;
+  color: #0c4a6e;
+  letter-spacing: 0.5px;
+}
+
+/* INPUTS */
+.libform-form input {
+  width: 100%;
+  padding: 11px;
+  margin-bottom: 14px;
+
+  border-radius: 10px;
+  border: 1px solid #cbd5e1;
+
+  font-size: 14px;
+  outline: none;
+
+  transition: all 0.25s ease;
+}
+
+/* FOCUS */
+.libform-form input:focus {
+  border-color: #0284c7;
+  box-shadow: 0 0 0 2px rgba(2, 132, 199, 0.2);
+}
+
+/* READONLY */
+.libform-form input[readonly] {
+  background-color: #f1f5f9;
+  cursor: not-allowed;
+}
+
+/* BUTTON */
+.libform-form button {
+  width: 100%;
+  padding: 11px;
+
+  border: none;
+  border-radius: 10px;
+
+  background: linear-gradient(135deg, #0284c7, #0369a1);
+  color: white;
+
+  font-size: 15px;
+  font-weight: 500;
+
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* BUTTON HOVER */
+.libform-form button:hover {
+  background: linear-gradient(135deg, #22c55e, #16a34a);
+  transform: scale(1.03);
+}
+
+/* CLICK */
+.libform-form button:active {
+  transform: scale(0.98);
+}
+
+/* RESPONSIVE */
+@media (max-width: 400px) {
+  .libform-form {
+    width: 100%;
+    padding: 20px;
+  }
+
+  .libform-title {
+    font-size: 20px;
+  }
+
+  .top-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}

@@ -1,0 +1,252 @@
+/* =========================
+   MAIN WRAPPER
+========================= */
+.edu-container {
+  min-height: 100vh;
+  padding: 20px;
+
+  /* DO NOT CHANGE BACKGROUND */
+  background: linear-gradient(135deg, #eef2ff, #ffffff);
+  background-attachment: fixed;
+
+  font-family: Arial, sans-serif;
+}
+
+/* =========================
+   TOP BAR
+========================= */
+.edu-topbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 15px 20px;
+  border-radius: 14px;
+
+  background: rgba(255, 255, 255, 0.6);
+  backdrop-filter: blur(12px);
+
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.edu-topbar h2 {
+  color: #1e3a8a;
+  font-size: 20px;
+}
+
+.edu-topbar button {
+  padding: 8px 14px;
+  border: none;
+  border-radius: 8px;
+
+  background: #1d4ed8;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edu-topbar button:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+/* =========================
+   MESSAGE
+========================= */
+.edu-message {
+  margin: 15px 0;
+  padding: 10px;
+  text-align: center;
+
+  font-weight: bold;
+  color: #1d4ed8;
+
+  background: rgba(255, 255, 255, 0.6);
+  border-radius: 10px;
+  backdrop-filter: blur(10px);
+}
+
+/* =========================
+   GRID LAYOUT
+========================= */
+.edu-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  margin-top: 25px;
+}
+
+/* =========================
+   CARD STYLE (GLASS EFFECT)
+========================= */
+.edu-card {
+  padding: 20px;
+  border-radius: 16px;
+
+  background: rgba(255, 255, 255, 0.7);
+  backdrop-filter: blur(14px);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.08);
+
+  transition: 0.3s ease;
+  position: relative;
+  overflow: hidden;
+}
+
+.edu-card:hover {
+  transform: translateY(-8px);
+}
+
+/* =========================
+   FULL WIDTH CARD
+========================= */
+.edu-full {
+  grid-column: span 2;
+}
+
+/* =========================
+   BUTTONS INSIDE CARDS
+========================= */
+.edu-card button {
+  margin: 6px 5px 0 0;
+  padding: 8px 12px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #1d4ed8;
+  color: white;
+
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.edu-card button:hover {
+  background: #2563eb;
+  transform: scale(1.05);
+}
+
+/* =========================
+   PROGRESS BAR
+========================= */
+.edu-progress-bar {
+  width: 100%;
+  height: 10px;
+
+  background: #e5e7eb;
+  border-radius: 10px;
+
+  overflow: hidden;
+  margin: 10px 0;
+}
+
+.edu-progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #1d4ed8, #3b82f6);
+  transition: width 0.4s ease;
+}
+
+/* =========================
+   VIDEO
+========================= */
+.edu-video {
+  width: 100%;
+  border-radius: 12px;
+  margin-top: 10px;
+}
+
+/* =========================
+   QUIZ STYLE
+========================= */
+.edu-card h2 {
+  color: #1e3a8a;
+  margin-bottom: 10px;
+}
+
+.edu-card p {
+  margin: 8px 0;
+}
+
+/* Quiz buttons different look */
+.edu-card button:nth-child(n+3) {
+  background: #3b82f6;
+}
+
+.edu-card button:nth-child(n+3):hover {
+  background: #1d4ed8;
+}
+
+/* =========================
+   RESULT CARD
+========================= */
+.edu-card p strong {
+  color: #111827;
+}
+
+/* =========================
+   CERTIFICATE
+========================= */
+.edu-certificate {
+  margin-top: 25px;
+  padding: 25px;
+
+  background: white;
+  border-radius: 14px;
+
+  text-align: center;
+
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+
+  animation: pop 0.4s ease;
+}
+
+.edu-certificate h2 {
+  color: #1d4ed8;
+}
+
+.edu-certificate button {
+  margin-top: 10px;
+  padding: 8px 14px;
+
+  border: none;
+  border-radius: 8px;
+
+  background: #ef4444;
+  color: white;
+
+  cursor: pointer;
+}
+
+.edu-certificate button:hover {
+  background: #dc2626;
+}
+
+/* =========================
+   ANIMATION
+========================= */
+@keyframes pop {
+  from {
+    transform: scale(0.8);
+    opacity: 0;
+  }
+  to {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+  .edu-full {
+    grid-column: span 1;
+  }
+
+  .edu-topbar {
+    flex-direction: column;
+    gap: 10px;
+    text-align: center;
+  }
+}

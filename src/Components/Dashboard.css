@@ -1,0 +1,240 @@
+/* =========================
+   DASHBOARD CONTAINER
+========================= */
+.dashboard-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+
+  min-height: 100vh;
+  padding: 60px 20px;
+
+  background: linear-gradient(135deg, #e0f7ff, #ffffff);
+
+  color: white;
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* =========================
+   TITLE
+========================= */
+.dashboard-container h1 {
+  font-size: 38px;
+  font-weight: 700;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+
+  background: linear-gradient(90deg, #00ffff, #ff00ff);
+  background-clip: text;
+  color: transparent;
+
+  text-align: center;
+}
+
+/* =========================
+   TOP NAV
+========================= */
+.top-nav {
+  width: 100%;
+  max-width: 1000px;
+
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  margin-bottom: 25px;
+  padding: 14px 20px;
+
+  background: rgba(10, 10, 20, 0.85);
+  backdrop-filter: blur(18px);
+
+  border: 1px solid rgba(0, 255, 255, 0.25);
+  border-radius: 14px;
+
+  box-shadow:
+    0 0 15px rgba(0, 255, 255, 0.15),
+    0 0 35px rgba(255, 0, 255, 0.1);
+}
+
+/* =========================
+   NAV BUTTONS
+========================= */
+.nav-btn {
+  padding: 10px 18px;
+  border-radius: 10px;
+
+  background: rgba(0, 0, 0, 0.6);
+  border: 1px solid #00ffff;
+
+  color: #00ffff;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: 0.3s ease;
+
+  box-shadow:
+    0 0 10px rgba(0,255,255,0.2),
+    inset 0 0 8px rgba(0,255,255,0.1);
+}
+
+.nav-btn:hover {
+  background: rgba(0, 255, 255, 0.15);
+  color: #ffffff;
+
+  box-shadow:
+    0 0 20px #00ffff,
+    0 0 40px rgba(255, 0, 255, 0.3);
+
+  transform: scale(1.08);
+}
+
+/* =========================
+   PAGE INDICATOR
+========================= */
+.page-indicator {
+  color: #ffffff;
+  font-size: 14px;
+  letter-spacing: 1px;
+
+  padding: 6px 14px;
+  border-radius: 10px;
+
+  background: rgba(255, 255, 255, 0.05);
+  border: 1px solid rgba(0, 255, 255, 0.2);
+
+  box-shadow: 0 0 10px rgba(0,255,255,0.1);
+}
+
+.page-indicator span {
+  color: #00ffff;
+  font-weight: bold;
+  text-shadow: 0 0 12px #00ffff;
+}
+
+/* =========================
+   GRID
+========================= */
+.card-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 30px;
+
+  width: 100%;
+  max-width: 1000px;
+  margin-top: 30px;
+}
+
+/* =========================
+   CARD (UPDATED)
+========================= */
+.card {
+  height: 160px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+
+  border-radius: 20px;
+  cursor: pointer;
+
+  font-size: 18px;
+  font-weight: 600;
+  text-align: center;
+
+  /* NEW COLORFUL CARD BACKGROUND */
+  background: linear-gradient(135deg, #0bc4e0, #69c6ea, #07f77b);
+  backdrop-filter: blur(12px);
+
+  border: 1px solid rgba(0, 0, 0, 0.08);
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+
+  transition: all 0.3s ease;
+
+  position: relative;
+  overflow: hidden;
+
+  color: black;   /* ✅ TEXT BLACK */
+  gap: 10px;
+}
+
+/* CARD HOVER */
+.card:hover {
+  transform: translateY(-10px) scale(1.05);
+
+  background: linear-gradient(135deg, #32e20f, #ffffff);
+
+  border: 1px solid #001aff;
+
+  box-shadow:
+    0 0 25px rgba(255, 77, 0, 0.3),
+    0 0 50px rgba(255, 0, 255, 0.15);
+}
+
+/* SWIPE EFFECT */
+.card::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: -120%;
+  width: 120%;
+  height: 100%;
+
+  background: linear-gradient(
+    120deg,
+    transparent,
+    rgba(0, 255, 255, 0.15),
+    transparent
+  );
+
+  transition: 0.5s;
+}
+
+.card:hover::before {
+  left: 120%;
+}
+
+/* ARROW */
+.card::after {
+  content: "➜";
+  position: absolute;
+  right: 18px;
+  bottom: 15px;
+
+  font-size: 18px;
+  color: rgba(0, 0, 0, 0.5);
+
+  opacity: 0;
+  transition: 0.3s ease;
+}
+
+.card:hover::after {
+  opacity: 1;
+  transform: translateX(5px);
+}
+
+/* CLICK */
+.card:active {
+  transform: scale(0.97);
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 600px) {
+  .dashboard-container h1 {
+    font-size: 28px;
+  }
+
+  .card {
+    height: 140px;
+    font-size: 16px;
+  }
+
+  .top-nav {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
